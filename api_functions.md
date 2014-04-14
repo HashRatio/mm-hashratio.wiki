@@ -1,3 +1,24 @@
+### LED
+
+````
+//
+// LED点亮
+// @params int index LED索引，从零开始
+//
+void led_on(int index);
+
+//
+// LED关闭
+// @params int index LED索引，从零开始
+//
+void led_off(int index);
+
+//
+// LED闪动
+// @params int index LED索引，从零开始
+//
+void led_blink(int index);
+````
 
 ### 温度
 ````
