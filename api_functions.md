@@ -1,9 +1,11 @@
-````
-### 温度
-uint16_t temp_read();        // 读取
 
+### 温度
+````
+uint16_t temp_read();        // 读取
+````
 
 ### 风扇
+````
 //
 // 读取风扇转速，内部pwm直接转换为转速
 //
@@ -18,9 +20,10 @@ int fan_speed_read(int index);
 // @params int speed_percent 范围: [0, 100]
 //
 void fan_speed_write(int speed_percent);
-
+````
 
 ### 频率
+````
 //
 // 读取频率
 //
@@ -31,9 +34,10 @@ uint8_t freq_read();
 // @params int freq 频率，单位MHz
 //
 void freq_write(int freq);
-
+````
 
 ### 计算任务
+````
 struct work {
 	uint32_t nonce2;
 	uint8_t	task_id[8];	/* Nonce2 + job_id etc */
