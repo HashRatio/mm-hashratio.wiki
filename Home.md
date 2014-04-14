@@ -1,5 +1,5 @@
 Welcome to the mm-hashratio wiki!
 
-[api_functions](api_functions)
+[MM Internal API function](api_functions)
 
-[protocal with cgminer](protocal)
+[Protocol with Cgminer](protocal)
