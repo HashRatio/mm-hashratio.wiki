@@ -42,3 +42,18 @@
 12-15 | 4 | uint32_t | nonce
 16-19 | 4 | uint8_t[4] | job_id
 
+### HRTO_P_STATUS
+* 简介：获取状态
+
+#### 方向：cgminer <<<< fpga
+* pkg.data
+
+ 字节区间 | 大小 | 类型 | 说明 
+--------|-----|------|------
+0-3  | 4 | int32_t | 温度
+4-7  | 4 | uint16_t[2] | 风扇
+8-11 | 4 | uint32_t | local_work，统计数据
+12-15 | 4 | uint32_t | hw_work，统计数据
+
+
+
