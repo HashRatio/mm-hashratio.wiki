@@ -1,0 +1,2 @@
+mm_work是cgminer下发给mm的任务
+work是mm下发给各个芯片的任务
