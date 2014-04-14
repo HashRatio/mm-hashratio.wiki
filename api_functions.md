@@ -79,16 +79,16 @@ struct result {
 
 //
 // 下发计算任务
-// @params int index 芯片索引
-// @params uint8_t *buf 工作数据
-// @params int buf_size 工作数据长度
+// @params uint32_t index 芯片索引
+// @params struct work *w 工作数据
 //
 //
-int work_write(int index, struct work *w);
+int be200_send_work(uint32_t index, struct work *w);
 
 
 //
 // 读取完成的计算任务
+// @params uint32_t index 芯片索引
 //
-int work_read(int index, struct result *r);
+int work_read(uint32 index, struct result *r);
 ````
