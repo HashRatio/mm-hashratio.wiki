@@ -14,7 +14,7 @@ void led_on(int index);
 void led_off(int index);
 
 //
-// LED闪动
+// LED闪动，函数内置延时
 // @params int index LED索引，从零开始
 //
 void led_blink(int index);
