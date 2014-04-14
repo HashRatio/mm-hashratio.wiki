@@ -79,11 +79,11 @@ struct result {
 
 //
 // 下发计算任务
-// @params uint32_t index 芯片索引
+// @params uint32_t idx 芯片索引
 // @params struct work *w 工作数据
 //
 //
-int be200_send_work(uint32_t index, struct work *w);
+uint32_t be200_send_work(uint16_t idx, struct work *w);
 
 
 //
