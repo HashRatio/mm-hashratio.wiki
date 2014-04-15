@@ -36,7 +36,7 @@
 
  字节区间 | 大小 | 类型 | 说明 
 --------|-----|------|------
-0-3 | 4 | 4 | int32_t | Miner or Chip Index，挖矿模块或芯片索引
+0-3 | 4 | int32_t | Miner or Chip Index，挖矿模块或芯片索引
 4-7 | 4 | int32_t | pool_no，矿池编号
 8-11 | 4 | uint32_t | nonce2
 12-15 | 4 | uint32_t | nonce
