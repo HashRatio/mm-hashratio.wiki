@@ -48,14 +48,14 @@ void fan_speed_write(int speed_percent);
 //
 // 读取频率
 //
-uint8_t freq_read();
+uint8_t freq_read(uint8_t idx);
 
 //
 // 设置频率
 // @params int freq 频率，单位MHz
 // @params uint8_t multi 倍频
 //
-void freq_write(uint16_t idx, uint8_t multi);
+void freq_write(uint8_t idx, uint8_t multi);
 ````
 
 ### 计算任务
