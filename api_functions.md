@@ -54,7 +54,7 @@ uint8_t freq_read();
 // 设置频率
 // @params int freq 频率，单位MHz
 //
-void freq_write(int freq);
+void freq_write(uint16_t idx, int freq);
 ````
 
 ### 计算任务
