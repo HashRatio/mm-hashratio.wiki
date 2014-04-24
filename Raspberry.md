@@ -1,4 +1,5 @@
-## Flush img
+## 烧制镜像至SD卡
+
 #### download img
 
     http://www.raspberrypi.org/downloads
@@ -149,3 +150,13 @@ cgminer -o stratum+tcp://stratum.mining.eligius.st:3334 -u 1PDqnS6aC4xzUa9wPeJuk
 # cgminer -o stratum+tcp://stratum.mining.eligius.st:3334 -u 1PDqnS6aC4xzUa9wPeJukbRMaJtttdm4Aj -p xxxx --icarus-options 115200:1:1 --icarus-timing 3.0=100
 
 ```
+
+## 备份树莓派镜像
+
+````
+sudo dd bs=4m if=/dev/rdisk1 of=rpi_hashratio_20140425.img
+tar zcvf rpi_hashratio_20140425.img.tar.gz ./rpi_hashratio_20140425.img
+
+# img文件与SD一样大小，这里是8G，压缩文件大约900MB
+````
+
