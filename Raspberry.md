@@ -101,6 +101,27 @@ cp ~/.oh-my-zsh/templates/zshrc.zsh-template ~/.zshrc
 chsh -s `which zsh`
 ```
 
+### 设置系统时区
+````
+dpkg-reconfigure tzdata
+````
+
+### 安装nginx, php，用于查看监控数据
+
+````
+apt-get install nginx php5 php5-common php5-cli php5-fpm php5-gd php5-mcrypt php5-mysql php5-gmp
+
+# 修改nginx配置，支持php-fpm
+/etc/init.d/nginx restart
+
+# 设置时区，修改php.ini
+# date.timezone = Asia/Shanghai
+
+/etc/init.d/php5-fpm restart
+````
+
+
+
 ### Install cgminer
 
 ````
@@ -113,7 +134,7 @@ git clone https://github.com/ckolivas/cgminer.git
 
 cd cgminer
 ./autogen.sh
-./configure --enable-avalon --enable-icarus
+./configure --enable-hashratio
 make
 sudo make install
 ````
