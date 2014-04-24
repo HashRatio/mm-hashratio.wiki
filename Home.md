@@ -5,3 +5,5 @@ Welcome to the mm-hashratio wiki!
 [Protocol with Cgminer](protocol)
 
 [Benchmark](Benchmark)
+
+[Setup Raspberry PI](Raspberry)
